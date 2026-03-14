@@ -10,7 +10,7 @@ This repository contains my comprehensive notes, assignments, and algorithmic im
 
 ## 📂 Repository Structure
 * `/Annotated`: Comprehensive session-wise notes covering Bellman Equations, Policy and Value Iteration,Q-learning, TD approximately, on and off policy learning and convergence bounds of RL algorithms.
-* `/Assignments`: Assignment 1 featuring Gradient-based Bandits and Policy Iteration implementations.
+* `/Antariksh_Sengupta_RL_Assignment_1`: Assignment 1 featuring Gradient-based Bandits and Policy Iteration implementations.
 * `/Antariksh_Sengupta_RL_Assignment_2`: Assignment 2 focusing on Temporal Difference methods , and Functional Approximation and Proving Convergence Boinds of RL methods.
 
 ## 🛠️ Tech Stack
